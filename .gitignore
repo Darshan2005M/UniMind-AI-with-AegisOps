@@ -1,0 +1,93 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Database files, WAL, and locks
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+backend/unimind.db*
+unimind.db*
+
+# Vector stores and tenant data partitions
+chroma_db/
+**/chroma_db/
+data/chroma_db/
+backend/data/chroma_db/
+data/tenants/
+backend/data/tenants/
+
+# Local backups and temporary scratch files
+backups/
+scratch/
+check_chroma.py
+*.tmp
+*.bak
+*.log
+logs/
+
+# Frontend dependencies and production build outputs
+frontend/node_modules/
+node_modules/
+frontend/dist/
+dist/
+build/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local credentials and configuration
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.kubeconfig
+.kube/
+.aws/
+.ssh/
+.netrc
+.npmrc
+.pypirc
+credentials*.json
+service-account*.json
+service_account*.json
+client_secret*.json
+secrets/
+secrets.json
+secrets.yaml
+secrets.yml
+!helm/unimind-ai/templates/secrets.yaml
+*.local.yaml
+*.local.yml
+*.tfstate*
+*.tfvars
+deploy/k8s/01-configmaps-secrets.yaml
+*.joblib
+*.zip
+data/live_verification_results.json
+repo/
+github-public/
